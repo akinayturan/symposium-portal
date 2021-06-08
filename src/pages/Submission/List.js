@@ -89,7 +89,8 @@ export default function List() {
                                 "Topic",
                                 "Pap. Type",
                                 "Pre. Type",
-                                "Creator"
+                                "Creator",
+                                "Mails"
                             ]}
                             map={paper => [
                                 paper.id,
@@ -99,7 +100,8 @@ export default function List() {
                                 paper.parampap && paper.parampap.value,
                                 paper.parampre && paper.parampre.value,
                                 paper.user.name + " " + paper.user.surname,
-                                paper.authors.map(a => a.first_name + " " + a.last_name + (!!a.correspond ? "*" : "")).join(", ")
+                                paper.authors.map(a => a.first_name + " " + a.last_name + (!!a.correspond ? "*" : "")).join(", "),
+                                paper.authors.map(a => a.email).join(", ")
                             ]}
                         />
                     </>

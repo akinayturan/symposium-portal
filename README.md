@@ -2,7 +2,7 @@
 
 ## Dependency Baseline
 
-React 19.3.1, Vite 8.4.1 and the react-admin-base 0.10 ecosystem are used.
+React 19.3.1, Vite 8.4.5 and the react-admin-base 0.10 ecosystem are used.
 Router stays on 7.18.7 and react-intl on 10.2.2 to match Tabler's peer ranges.
 TypeScript stays on 6.0.3. The legacy aspect-ratio adapter remains on 1.x for
 its existing component/CSS interface. `bun.lock` is the deployment lockfile;

@@ -37,16 +37,16 @@
     "react-currency-input-field": "^4.0.14",
     "react-dom": "^19.3.1",
     "react-intl": "^10.2.2",
-    "react-router": "7.18.7",
-    "react-router-dom": "7.18.7",
+    "react-router": "7.18.8",
+    "react-router-dom": "7.18.8",
     "react-simple-code-editor": "^0.14.1",
     "recharts": "^3.11.3",
     "spark-md5": "^3.0.2",
-    "sweetalert2": "^11.26.28",
+    "sweetalert2": "^11.27.1",
     "react-scripts": "5.0.1",
     "reactstrap": "^9.2.3",
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "react-aspect-ratio": "^1.1.9",
     "uuid": "^14.0.3"
   },
@@ -54,8 +54,8 @@
     "@tsconfig/create-react-app": "^2.0.12",
     "sass": "^1.109.0",
     "typescript": "~6.0.3",
-    "vite": "^8.4.5",
-    "@vitejs/plugin-react": "^6.3.1"
+    "vite": "^8.4.6",
+    "@vitejs/plugin-react": "^6.4.0"
   },
   "scripts": {
     "dev": "vite --port 4000",
